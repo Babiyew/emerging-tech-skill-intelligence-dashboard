@@ -26,6 +26,13 @@ The project demonstrates modular JavaScript design, DOM manipulation, event-driv
 
 ---
 
+## 🎨 Design Inspiration
+
+The UI layout and structure were inspired by modern dashboard patterns
+from Bootstrap documentation and Figma Community templates.
+
+---
+
 ## 🛠 Technologies Used
 
 - HTML5  
@@ -121,6 +128,17 @@ http://localhost:3000
 ✔ Responsive design  
 ✔ Clear documentation  
 ✔ Testing instructions included  
+
+---
+
+## 🚀 Future Improvements
+
+- Add user authentication and profile management
+- Integrate a backend database (Node + Express + MongoDB)
+- Add data visualization charts using Chart.js
+- Export study logs to CSV
+- Implement dark mode toggle
+- Deploy to a public hosting platform (Render / Netlify)
 
 ---
 
