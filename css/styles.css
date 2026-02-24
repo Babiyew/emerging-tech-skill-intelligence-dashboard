@@ -1,0 +1,18 @@
+/* Clean summary toggle */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  user-select: none;
+}
+
+/* Slightly softer card */
+.card {
+  border-radius: 12px;
+}
